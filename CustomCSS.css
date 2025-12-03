@@ -1,0 +1,526 @@
+/** Custom CSS */
+.page-id-124 main > div > figure:first-child {
+	display: none;
+}
+
+/* Home page styling */
+.page-id-124 .wp-block-group.alignfull.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained {
+	margin-top: -110px;
+}
+
+.page-id-124 h1.wp-block-post-title {
+	display: none;
+}
+
+/* English Home page styling */
+.page-id-1617 .wp-block-group.alignfull.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained {
+	margin-top: -110px;
+}
+
+.page-id-1617 h1.wp-block-post-title {
+	display: none;
+}
+
+.page-id-1617 main > div > figure:first-child {
+	display: none;
+}
+
+/* Location page styling */
+.page-id-11 .wp-block-group.alignfull.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained {
+	margin-top: -110px;
+}
+
+.page-id-11 h1.wp-block-post-title {
+	display: none;
+}
+
+/*Tickets table - convert BGN to EUR */
+.tix-ticket-341 .tix-column-price:after {
+	font-size: 12px;
+	content: '€25.56';
+}
+
+.tix-ticket-377 .tix-column-price:after {
+	font-size: 12px;
+	content: '€20.45';
+}
+
+.tix-ticket-376 .tix-column-price:after {
+	font-size: 12px;
+	content: '€102.24';
+}
+
+.tix-ticket-541 .tix-column-price:after {
+	font-size: 12px;
+	content: '€204.48';
+}
+
+.tix-ticket-7135 .tix-column-price:after {
+	font-size: 12px;
+	content: '€511.20';
+}
+
+/* Tickets table - styling
+table */
+ {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+#tix .tix-tickets-list .tix-column-description {
+	font-weight: bold;
+}
+
+th, td {
+	padding: .7rem 0;
+}
+
+#tix {
+	max-width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+@media (min-width: 1024px) {
+	table.tix_tickets_table.tix-tickets-list {
+		min-width: 600px;
+	}
+}
+
+thead {
+	background-color: #6400FF;
+}
+
+th.tix-column-description {
+	font-weight: bold;
+	color: white;
+}
+
+td.tix-column-description {
+	color: black;
+}
+
+.tix-tickets-list .tix-ticket-title {
+	font-weight: bold;
+	color: black;
+	text-align: center;
+}
+
+th.tix-column-price {
+	color: white;
+}
+
+td.tix-tickets-list .tix-column-price {
+	color: black;
+}
+
+td.tix-column-price {
+	text-align: center;
+}
+
+th.tix-column-remaining {
+	color: white;
+}
+
+td.tix-tickets-list .tix-column-remaining {
+	color: black;
+}
+
+td.tix-column-remaining {
+	text-align: center;
+}
+
+th.tix-column-quantity {
+	color: white;
+}
+
+td.tix-tickets-list .tix-column-quantity {
+	color: black;
+}
+
+td.tix-column-quantity {
+	text-align: center;
+}
+
+input[type="submit"] {
+	background-color: #6400FF;
+	color: white;
+	padding: 10px 20px;
+	font-size: 16px;
+	font-family: 'Sofia Sans';
+	font-weight: 700;
+	border-color: white;
+}
+
+th.tix-column-per-ticket {
+	color: white;
+}
+
+select#tix-qty-377, #tix-qty-376, #tix-qty-341 {
+	font-family: 'Sofia Sans';
+	font-size: 16px;
+}
+
+input#tix_attendee_info-1-first_name, #tix_attendee_info-1-last_name, #tix_attendee_info-1-email {
+	font-family: 'Sofia Sans';
+	font-size: 16px;
+}
+
+th {
+	color: #ffffff !important;
+}
+
+/* Tickets dash icon */
+@media (min-width: 1024px) {
+	span.dashicons.dashicons-tickets {
+		font-size: 200px;
+		color: #6400FF;
+		overflow: visible;
+		padding-left: 7%;
+		padding-bottom: 1%;
+	}
+}
+
+@media (max-width: 1024px) {
+	span.dashicons.dashicons-tickets {
+		font-size: 80px;
+		color: #6400FF;
+		overflow: visible;
+		padding-left: 42%;
+		padding-bottom: 3%;
+		margin-top: -10px;
+		margin-bottom: 30px;
+	}
+}
+
+/* Footer */
+#footer-menu {
+	display: none !important;
+}
+
+/*Call for speakers form styles */
+.wcsof-speaker-application-form .grunion-label-required {
+	opacity: 1;
+}
+
+.wcsof-speaker-application-form .grunion-label-required:before {
+	color: var(--wp--preset--color--contrast);
+	font-size: var(--jetpack--contact-form--font-size);
+	font-weight: 700;
+}
+
+.wcsof-speaker-application-form [for="g5-name"] .grunion-label-required:before {
+	content: '/ Име ';
+}
+
+.wcsof-speaker-application-form [for="speaker-email"] .grunion-label-required:before {
+	content: '/ Имейл ';
+}
+
+.wcsof-speaker-application-form [for="speaker-username"] .grunion-label-required:before {
+	content: '/ Потребителско име в WordPress.org ';
+}
+
+.wcsof-speaker-application-form [for="contact-form-comment-g5-yourbio"] .grunion-label-required:before {
+	content: '/ Информация за вас ';
+}
+
+.wcsof-speaker-application-form [for="g5-topictitle"] .grunion-label-required:before {
+	content: '/ Заглавие на лекцията ';
+}
+
+.wcsof-speaker-application-form [for="contact-form-comment-g5-topicdescription"] .grunion-label-required:before {
+	content: '/ Описание на лекцията ';
+}
+
+.wcsof-speaker-application-form [for="g5-intendedaudience"] .grunion-label-required:before {
+	content: '/ Целева аудитория ';
+}
+
+.wcsof-speaker-application-form #first-time-speaker-label .grunion-field-label:after {
+	content: '/ За пръв път ли ще сте лектор на събитие за WordPress? ';
+}
+
+.wcsof-speaker-application-form [for="contact-form-comment-g5-pastspeakingexperiencenotnecessarytoapply"]:after {
+	content: '/ Предишен опит като лектор (не е задължителен) ';
+}
+
+.wcsof-speaker-application-form #lecture-format-label .grunion-field-label span::before {
+	content: ' / Какъв е предпочитаният формат? ';
+}
+
+.wcsof-speaker-application-form [for="first-time-speaker-Yes"] span:after {
+	content: ' / Да';
+}
+
+.wcsof-speaker-application-form [for="first-time-speaker-No"] span:after {
+	content: ' / Не';
+}
+
+.wcsof-speaker-application-form [for="first-time-speaker-Unsure"] span:after {
+	content: ' / Не знам';
+}
+
+.wcsof-speaker-application-form .grunion-label-required:after {
+	content: ' / (задължително)';
+}
+
+/* WP icon in Social links block */
+li.wp-social-link.wp-social-link-wordpress.wp-org-profile.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+li.wp-social-link.wp-social-link-wordpress.wp-personal-blog.wp-block-social-link {
+	background-color: white;
+	color: black;
+}
+
+li.wp-social-link.wp-social-link-wordpress.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+li.wp-social-link.wp-social-link-bluesky.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+li.wp-social-link.wp-social-link-facebook.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+li.wp-social-link.wp-social-link-x.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+li.wp-social-link.wp-social-link-instagram.wp-block-social-link, 
+li.wp-social-link.wp-social-link-linkedin.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+li.wp-social-link.wp-social-link-chain.wp-block-social-link {
+	background-color: #a3ff00;
+	color: #6400FF;
+}
+
+/* Atendees page styling */
+#tix-attendees li {
+	float: left;
+/* width: 50%; */
+	margin-bottom: 40px !important;
+/* height: 80px; */
+}
+
+img.avatar.avatar-96.photo {
+	width: 96px !important;
+	height: 96px !important;
+}
+
+.tix-field.tix-attendee-name {
+	font-size: 18px !important;
+	font-weight: bold;
+	padding-top: 40px;
+	padding-left: 40px;
+}
+
+#tix-attendees .avatar {
+	float: center;
+	width: 60px;
+	height: 60px;
+	border: #A3FF00;
+	border-style: solid;
+	border-width: 5px;
+	border-radius: 100px;
+}
+
+@media (max-width: 1024px) {
+	.tix-field.tix-attendee-name {
+		text-align: center;
+	}
+	
+	.tix-field.tix-attendee-name .tix-first,
+																																											.tix-field.tix-attendee-name .tix-last {
+		display: block;
+	}
+	
+	.tix-field.tix-attendee-name .tix-first::after {
+		content: "\A";
+		white-space: pre;
+	}
+	
+	#tix-attendees .tix-attendee-name {
+		display: table-footer-group !important;
+		line-height: 18px;
+		padding-top: 20px;
+	}
+	
+	#tix-attendees li {
+		margin-bottom: 40px !important;
+		height: 120px !important;
+	}
+}
+
+/* Atendees dash icon */
+@media (min-width: 1024px) {
+	span.dashicons-buddicons-buddypress-logo {
+		font-size: 120px;
+		color: #6400FF;
+		overflow: visible;
+		padding-left: 40%;
+		padding-bottom: 15%;
+	}
+}
+
+@media (max-width: 1024px) {
+	span.dashicons-buddicons-buddypress-logo {
+		font-size: 96px;
+		color: #6400FF;
+		overflow: visible;
+		padding-left: 35%;
+		padding-bottom: 15%;
+		margin-top: 5px;
+		margin-bottom: 30px;
+	}
+}
+
+/* Tickets button inside main menu */
+li.has-large-font-size.wp-block-navigation-item.nav-ticket.wp-block-navigation-link {
+	border-style: solid !important;
+	border: solid !important;
+	padding: 5px 10px !important;
+}
+
+i.dashicons.dashicons-tickets {
+	vertical-align: sub;
+	font-size: larger;
+	padding-right: 8px;
+}
+
+/* Hide Call for Sponsors Content  
+.hide-callforsponsors {
+	display: none !important;
+}*/
+/* Wordcamp Volunteer Badge */
+.badge-wordcamp-volunteer {
+	background: #fff;
+	box-shadow: 0 0 0 4px rgb(247, 173, 67);
+	margin: 4px;
+	width: 32px;
+	height: 32px;
+	border: 6px solid white;
+	border-radius: 50%;
+	box-sizing: border-box;
+	top: 6px;
+	left: 0;
+}
+
+/* Homepage featured image */
+.page-id-124 .attachment-post-thumbnail {
+	display: none;
+}
+
+.page-id-124 .attachment-post-thumbnail:first-of-type {
+	display: block;
+}
+
+/* Mobile Menu */
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container {
+	width: 100%;
+	align-items: flex-start;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container li.wp-block-navigation-item.has-large-font-size.has-child.open-on-hover-click.wp-block-navigation-submenu {
+	align-items: flex-start;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container li.wp-block-navigation-item.has-large-font-size.has-child.open-on-hover-click.wp-block-navigation-submenu > ul.wp-block-navigation-submenu {
+	padding-top: 12px;
+	padding-left: 12px;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container li.wp-block-navigation-item.has-large-font-size.has-child.open-on-hover-click.wp-block-navigation-submenu > ul.wp-block-navigation-submenu > li.wp-block-navigation-link {
+	align-items: flex-start;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation__container li.has-large-font-size.wp-block-navigation-item.nav-ticket.wp-block-navigation-link {
+	width: 100%;
+	display: block;
+	box-sizing: border-box;
+	text-align: center;
+	margin-top: 32px;
+}
+
+/* Call for Speakers Form Fix */
+.wcfd-disabled-form #wcorg-login-message {
+	z-index: 9 !important;
+}
+
+/* Sessions block */
+.wordcamp-schedule__session-category {
+	color: #6400ff;
+	font-size: inherit;
+	font-weight: 700;
+}
+
+@supports (display:grid) {
+	@media screen and (min-width: 550px) {
+	body:not(.block-editor-page) .wordcamp-schedule:not(.is-style-single-column-layout) .wordcamp-schedule__column-header {
+		background-color: #6400ff;
+		color: #a3ff00;
+		display: block;
+		grid-row: tracks;
+		margin: 0 -1px;
+		padding: 10px 5px 5px;
+		position: static;
+		top: 0;
+		z-index: 1;
+	}
+}
+
+	
+}
+
+h3.wordcamp-schedule__time-slot-header.has-sessions {
+	background-color: #6400ff !important;
+	color: #a3ff00;
+}
+
+div#wordcamp-schedule__session-1959 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-1967 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-1959 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-1991 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-1999 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-2010 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-2012 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+div#wordcamp-schedule__session-1982 h4.wordcamp-schedule__session-title {
+	justify-content: center;
+}
+
+h3.wordcamp-schedule__time-slot-header.is-empty {
+	display: none !important;
+}
